@@ -19,12 +19,12 @@
         "cells": [
           {
             "position": {
-              "x": 70,
-              "y": 35
+              "x": 63,
+              "y": -12
             },
             "size": {
-              "width": 350,
-              "height": 400
+              "width": 1480,
+              "height": 700
             },
             "attrs": {
               "label": {
@@ -39,6 +39,32 @@
               "type": "tm.BoundaryBox",
               "name": "Интернет",
               "description": "Первая зона доверия (внешняя)",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false
+            }
+          },
+          {
+            "position": {
+              "x": 492.9999999999959,
+              "y": 10.000000000006139
+            },
+            "size": {
+              "width": 1010,
+              "height": 630
+            },
+            "attrs": {
+              "label": {
+                "text": "Веб-приложение"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "id": "d6a9faa2-1f56-40fa-a06f-323ce34beb29",
+            "zIndex": -1,
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "Веб-приложение",
+              "description": "Вторая зона доверия",
               "isTrustBoundary": true,
               "hasOpenThreats": false
             }
@@ -1116,8 +1142,8 @@
             },
             "vertices": [
               {
-                "x": 970,
-                "y": 50
+                "x": 980,
+                "y": 80
               }
             ]
           },
@@ -1167,8 +1193,8 @@
             },
             "vertices": [
               {
-                "x": 980,
-                "y": 80
+                "x": 990,
+                "y": 110
               }
             ]
           },
@@ -1595,11 +1621,11 @@
             },
             "vertices": [
               {
-                "x": 1300,
-                "y": 300
+                "x": 1370,
+                "y": 320
               },
               {
-                "x": 1020,
+                "x": 1230,
                 "y": 300
               }
             ]
@@ -2530,7 +2556,7 @@
           },
           {
             "position": {
-              "x": 1200,
+              "x": 1210,
               "y": 50
             },
             "size": {
@@ -3022,13 +3048,6 @@
               "storesCredentials": false,
               "storesInventory": false,
               "threats": []
-            },
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove"
-              ],
-              "name": null
             }
           }
         ]
