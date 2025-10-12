@@ -45,12 +45,12 @@
           },
           {
             "position": {
-              "x": 492.9999999999959,
-              "y": 10.000000000006139
+              "x": 492.99999999999557,
+              "y": 8.000000000000341
             },
             "size": {
-              "width": 1010,
-              "height": 630
+              "width": 1030,
+              "height": 660
             },
             "attrs": {
               "label": {
@@ -65,6 +65,32 @@
               "type": "tm.BoundaryBox",
               "name": "Веб-приложение",
               "description": "Вторая зона доверия",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false
+            }
+          },
+          {
+            "position": {
+              "x": 1180,
+              "y": 27.999999999999943
+            },
+            "size": {
+              "width": 320,
+              "height": 620
+            },
+            "attrs": {
+              "label": {
+                "text": "Базы данных"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "id": "9779858d-a42a-4fcf-881d-cb2bce4b8b84",
+            "zIndex": -1,
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "Базы данных",
+              "description": "Третья зона доверия",
               "isTrustBoundary": true,
               "hasOpenThreats": false
             }
@@ -821,7 +847,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Запрос",
-              "description": "Запрос на переход во внутренний портал, где он сможет загрузить любую инфу и указать свои реквизиты для получения вознаграждения, если его инфу опубликуют",
+              "description": "Запрос на переход во внутренний портал и сервис оплаты, где он сможет загрузить любую инфу и указать свои реквизиты для получения вознаграждения, если его инфу опубликуют и получить вознаград",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -847,7 +873,7 @@
             "vertices": [
               {
                 "x": 330,
-                "y": 310
+                "y": 338
               }
             ]
           },
@@ -1043,7 +1069,12 @@
               "cell": "78123676-7cd6-4bda-948c-34d706535c2a",
               "port": "a05b7264-1253-425d-8951-378ac15ea4b2"
             },
-            "vertices": []
+            "vertices": [
+              {
+                "x": 450,
+                "y": 210
+              }
+            ]
           },
           {
             "shape": "flow",
@@ -1439,7 +1470,7 @@
             "data": {
               "type": "tm.Flow",
               "name": "Data Flow",
-              "description": "Отправка уже аутентифицированных журналистов в сервис для создания новостей",
+              "description": "Отправка уже аутентифицированных журналистов в сервис для создания новостейПере",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -1831,6 +1862,972 @@
               {
                 "x": 1010,
                 "y": 170
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Отправка логов",
+              "description": "Логирывание пользователей, кто аутентифицируется",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Отправка логов"
+            ],
+            "id": "08aac0e8-750c-42e5-bc7e-89cd40c9fd35",
+            "source": {
+              "cell": "253a4683-70d8-40c6-a305-e39981607561",
+              "port": "f6e34110-df9a-448f-9349-3aa956afff9f"
+            },
+            "target": {
+              "cell": "b9e7328f-b326-462e-b512-152f14352514",
+              "port": "4983fb9d-03fa-4217-9a49-92576846f72a"
+            },
+            "vertices": [
+              {
+                "x": 1290,
+                "y": 30
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Отправка логов",
+              "description": "Логирование действий редактора при редактирований/публикаций новостей",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Отправка логов"
+            ],
+            "id": "0b0e1f6c-d32f-4f1a-b4c7-a754ddb76e87",
+            "source": {
+              "cell": "5f362e1a-de43-4c9e-8685-6e867dd89689",
+              "port": "f6e34110-df9a-448f-9349-3aa956afff9f"
+            },
+            "target": {
+              "cell": "b9e7328f-b326-462e-b512-152f14352514",
+              "port": "4085859b-1fbe-40ab-bd82-3c4264db8b14"
+            },
+            "vertices": [
+              {
+                "x": 1030,
+                "y": 130
+              },
+              {
+                "x": 1330,
+                "y": 130
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Отправка логов",
+              "description": "Логирование действий Стингера при добавлении своего контента",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Отправка логов"
+            ],
+            "id": "c3f9dabc-7d65-4807-97c0-8a1ba5e6be75",
+            "source": {
+              "cell": "66f15a5b-9b46-4a6c-8f40-90628e6e8ae7",
+              "port": "c2c185da-421e-40ef-befc-9f4a94c8a848"
+            },
+            "target": {
+              "cell": "b9e7328f-b326-462e-b512-152f14352514",
+              "port": "4085859b-1fbe-40ab-bd82-3c4264db8b14"
+            },
+            "vertices": [
+              {
+                "x": 670,
+                "y": 510
+              },
+              {
+                "x": 1050,
+                "y": 490
+              },
+              {
+                "x": 1440,
+                "y": 420
+              },
+              {
+                "x": 1460,
+                "y": 210
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Отправка логов",
+              "description": "Логирование действий журналистов при создании новостей",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Отправка логов"
+            ],
+            "id": "dad5f68e-9f5b-4b28-ae3f-5b89e7cacc9e",
+            "source": {
+              "cell": "3f0e55db-5c11-4c84-9a85-081c09fb14cd",
+              "port": "365cdcf5-97d1-4b59-b401-bee430a64052"
+            },
+            "target": {
+              "cell": "b9e7328f-b326-462e-b512-152f14352514",
+              "port": "4085859b-1fbe-40ab-bd82-3c4264db8b14"
+            },
+            "vertices": [
+              {
+                "x": 1260,
+                "y": 250
+              },
+              {
+                "x": 1417,
+                "y": 220
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Отправка логов",
+              "description": "Логирование действий редакторов при публикации рекламных баннеров",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Отправка логов"
+            ],
+            "id": "b96fd45d-147d-47fe-b4e9-5fad633e4fda",
+            "source": {
+              "cell": "ba7a038d-cc62-45ce-8229-5ad538a0b69f",
+              "port": "365cdcf5-97d1-4b59-b401-bee430a64052"
+            },
+            "target": {
+              "cell": "b9e7328f-b326-462e-b512-152f14352514",
+              "port": "4085859b-1fbe-40ab-bd82-3c4264db8b14"
+            },
+            "vertices": [
+              {
+                "x": 960,
+                "y": 370
+              },
+              {
+                "x": 1150,
+                "y": 350
+              },
+              {
+                "x": 1360,
+                "y": 260
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Запрос",
+              "description": "Заносит информацию о рекламе, которую надо показать.",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Запрос"
+            ],
+            "id": "5544d515-ac29-4249-b5b7-c128a86a93dc",
+            "source": {
+              "cell": "22a5929a-9fe7-4584-a9ca-1b9a4dc85e0d",
+              "port": "365cdcf5-97d1-4b59-b401-bee430a64052"
+            },
+            "target": {
+              "cell": "9c646672-f249-4c15-9bde-f81f902b9f33",
+              "port": "4085859b-1fbe-40ab-bd82-3c4264db8b14"
+            },
+            "vertices": [
+              {
+                "x": 1180,
+                "y": 560
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Ответ",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Ответ"
+            ],
+            "id": "faeacc0d-2e1e-42c8-a11d-1ab605ef8afc",
+            "source": {
+              "cell": "9c646672-f249-4c15-9bde-f81f902b9f33",
+              "port": "4085859b-1fbe-40ab-bd82-3c4264db8b14"
+            },
+            "target": {
+              "cell": "22a5929a-9fe7-4584-a9ca-1b9a4dc85e0d",
+              "port": "365cdcf5-97d1-4b59-b401-bee430a64052"
+            },
+            "vertices": [
+              {
+                "x": 1170,
+                "y": 540
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Ответ",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Ответ"
+            ],
+            "id": "411e5353-4f59-4f6a-b8df-8542245dc367",
+            "source": {
+              "cell": "8bb952d8-3000-408a-b712-36ebc0cffaf3",
+              "port": "c796c581-03f4-4f38-b251-544919171086"
+            },
+            "target": {
+              "cell": "22a5929a-9fe7-4584-a9ca-1b9a4dc85e0d",
+              "port": "c2c185da-421e-40ef-befc-9f4a94c8a848"
+            },
+            "vertices": [
+              {
+                "x": 1450,
+                "y": 260
+              },
+              {
+                "x": 1400,
+                "y": 580
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Запрос",
+              "description": "Запрашивает информацию, чей контент стингера был опубликован на сайте.",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Запрос"
+            ],
+            "id": "045c06c2-1068-4fe7-9155-9e273fd847e8",
+            "source": {
+              "cell": "22a5929a-9fe7-4584-a9ca-1b9a4dc85e0d",
+              "port": "c2c185da-421e-40ef-befc-9f4a94c8a848"
+            },
+            "target": {
+              "cell": "8bb952d8-3000-408a-b712-36ebc0cffaf3",
+              "port": "c796c581-03f4-4f38-b251-544919171086"
+            },
+            "vertices": [
+              {
+                "x": 1380,
+                "y": 630
+              },
+              {
+                "x": 1480,
+                "y": 280
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Data Flow",
+              "description": "Отправка стингера и покупателя рекламы на сервис оплаты.",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Data Flow"
+            ],
+            "id": "ab7c5dae-21a7-4003-9187-528deebadcc5",
+            "source": {
+              "cell": "78123676-7cd6-4bda-948c-34d706535c2a",
+              "port": "c2c185da-421e-40ef-befc-9f4a94c8a848"
+            },
+            "target": {
+              "cell": "22a5929a-9fe7-4584-a9ca-1b9a4dc85e0d",
+              "port": "a05b7264-1253-425d-8951-378ac15ea4b2"
+            },
+            "vertices": [
+              {
+                "x": 510,
+                "y": 430
+              },
+              {
+                "x": 580,
+                "y": 560
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Ответ",
+              "description": "Отправка новостей и рекламных баннеров на веб-сайт и получение вознаграждения стенгерам",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Ответ"
+            ],
+            "id": "13e1695e-5b12-430c-b083-62fddce92489",
+            "source": {
+              "cell": "78123676-7cd6-4bda-948c-34d706535c2a",
+              "port": "a05b7264-1253-425d-8951-378ac15ea4b2"
+            },
+            "target": {
+              "cell": "1ef582f5-37e9-4adb-81aa-3e97b7548859",
+              "port": "365cdcf5-97d1-4b59-b401-bee430a64052"
+            },
+            "vertices": [
+              {
+                "x": 460,
+                "y": 260
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Ответ",
+              "description": "Получение вознаграждения за работу",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Ответ"
+            ],
+            "id": "65417b78-dbca-418d-a8cf-8385d1586e85",
+            "source": {
+              "cell": "1ef582f5-37e9-4adb-81aa-3e97b7548859",
+              "port": "c2c185da-421e-40ef-befc-9f4a94c8a848"
+            },
+            "target": {
+              "cell": "862f0943-7375-479d-9c79-392f8fa2d8e5",
+              "port": "1353878f-0a93-46ba-a685-c17a948c89b7"
+            },
+            "vertices": [
+              {
+                "x": 300,
+                "y": 300
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Отправка логов",
+              "description": "Логирование того, кто сколько заплатил и кто сколько получил",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Отправка логов"
+            ],
+            "id": "e7adf172-3c18-49ba-bb23-7782ce3fe652",
+            "source": {
+              "cell": "22a5929a-9fe7-4584-a9ca-1b9a4dc85e0d",
+              "port": "f6e34110-df9a-448f-9349-3aa956afff9f"
+            },
+            "target": {
+              "cell": "b9e7328f-b326-462e-b512-152f14352514",
+              "port": "4085859b-1fbe-40ab-bd82-3c4264db8b14"
+            },
+            "vertices": [
+              {
+                "x": 1440,
+                "y": 440
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Запрос",
+              "description": "Запись транзакций в БД",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Запрос"
+            ],
+            "id": "f93d136b-d176-4faa-af17-3e6b89b7e702",
+            "source": {
+              "cell": "22a5929a-9fe7-4584-a9ca-1b9a4dc85e0d",
+              "port": "f6e34110-df9a-448f-9349-3aa956afff9f"
+            },
+            "target": {
+              "cell": "17bf37c0-f118-491f-83c4-d86c8baa0663",
+              "port": "f67dc74d-7be5-42e4-ac91-fcce014b664c"
+            },
+            "vertices": [
+              {
+                "x": 1070,
+                "y": 540
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Ответ",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Ответ"
+            ],
+            "id": "08af3f9a-2a2f-4b06-aeac-b9bca356ede4",
+            "source": {
+              "cell": "17bf37c0-f118-491f-83c4-d86c8baa0663",
+              "port": "f67dc74d-7be5-42e4-ac91-fcce014b664c"
+            },
+            "target": {
+              "cell": "22a5929a-9fe7-4584-a9ca-1b9a4dc85e0d",
+              "port": "f6e34110-df9a-448f-9349-3aa956afff9f"
+            },
+            "vertices": [
+              {
+                "x": 1040,
+                "y": 500
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Запрос",
+              "description": "Запрос на переход на сервис оплаты, для покупки рекламы",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Запрос"
+            ],
+            "id": "459b28a7-97a1-4f29-b2d3-6698f136c2d7",
+            "source": {
+              "cell": "14b94d9a-a7b6-4325-b9ca-8c206f5bbfa5",
+              "port": "1353878f-0a93-46ba-a685-c17a948c89b7"
+            },
+            "target": {
+              "cell": "1ef582f5-37e9-4adb-81aa-3e97b7548859",
+              "port": "c2c185da-421e-40ef-befc-9f4a94c8a848"
+            },
+            "vertices": [
+              {
+                "x": 340,
+                "y": 400
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Data Flow",
+              "description": "Отправка рекламных баннеров на сайт",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Data Flow"
+            ],
+            "id": "c8eb43d9-3b25-4831-9f53-b6dd50f3a6a1",
+            "source": {
+              "cell": "9c646672-f249-4c15-9bde-f81f902b9f33",
+              "port": "4085859b-1fbe-40ab-bd82-3c4264db8b14"
+            },
+            "target": {
+              "cell": "78123676-7cd6-4bda-948c-34d706535c2a",
+              "port": "c2c185da-421e-40ef-befc-9f4a94c8a848"
+            },
+            "vertices": [
+              {
+                "x": 690,
+                "y": 440
+              },
+              {
+                "x": 640,
+                "y": 400
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Data Flow",
+              "description": "Отправка уже отредактированной рекламы с нужным статусом (там опубликованные, например)",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Data Flow"
+            ],
+            "id": "ba689fac-c64b-42e6-b7ca-97c700f898d3",
+            "source": {
+              "cell": "8bb952d8-3000-408a-b712-36ebc0cffaf3",
+              "port": "f67dc74d-7be5-42e4-ac91-fcce014b664c"
+            },
+            "target": {
+              "cell": "78123676-7cd6-4bda-948c-34d706535c2a",
+              "port": "f6e34110-df9a-448f-9349-3aa956afff9f"
+            },
+            "vertices": [
+              {
+                "x": 810,
+                "y": 150
+              },
+              {
+                "x": 710,
+                "y": 180
               }
             ]
           },
@@ -2913,7 +3910,7 @@
             "data": {
               "type": "tm.Store",
               "name": "БД рекламы",
-              "description": "",
+              "description": "БД для хранения рекламы, которая будет на сайте",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -2928,7 +3925,7 @@
           },
           {
             "position": {
-              "x": 1200,
+              "x": 1210,
               "y": 140
             },
             "size": {
@@ -3047,6 +4044,491 @@
               "isSigned": false,
               "storesCredentials": false,
               "storesInventory": false,
+              "threats": []
+            }
+          },
+          {
+            "position": {
+              "x": 1357,
+              "y": 50
+            },
+            "size": {
+              "width": 120,
+              "height": 60
+            },
+            "attrs": {
+              "text": {
+                "text": "БД для логов"
+              },
+              "topLine": {
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              },
+              "bottomLine": {
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "store",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "4983fb9d-03fa-4217-9a49-92576846f72a"
+                },
+                {
+                  "group": "right",
+                  "id": "c796c581-03f4-4f38-b251-544919171086"
+                },
+                {
+                  "group": "bottom",
+                  "id": "4085859b-1fbe-40ab-bd82-3c4264db8b14"
+                },
+                {
+                  "group": "left",
+                  "id": "f67dc74d-7be5-42e4-ac91-fcce014b664c"
+                }
+              ]
+            },
+            "id": "b9e7328f-b326-462e-b512-152f14352514",
+            "zIndex": 21,
+            "data": {
+              "type": "tm.Store",
+              "name": "БД для логов",
+              "description": "БД для логов",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isALog": false,
+              "isEncrypted": false,
+              "isSigned": false,
+              "storesCredentials": false,
+              "storesInventory": false,
+              "threats": []
+            }
+          },
+          {
+            "position": {
+              "x": 668,
+              "y": 540
+            },
+            "size": {
+              "width": 90,
+              "height": 90
+            },
+            "attrs": {
+              "text": {
+                "text": "Сервис \nоплаты"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "f6e34110-df9a-448f-9349-3aa956afff9f"
+                },
+                {
+                  "group": "right",
+                  "id": "365cdcf5-97d1-4b59-b401-bee430a64052"
+                },
+                {
+                  "group": "bottom",
+                  "id": "c2c185da-421e-40ef-befc-9f4a94c8a848"
+                },
+                {
+                  "group": "left",
+                  "id": "a05b7264-1253-425d-8951-378ac15ea4b2"
+                }
+              ]
+            },
+            "id": "22a5929a-9fe7-4584-a9ca-1b9a4dc85e0d",
+            "zIndex": 22,
+            "data": {
+              "type": "tm.Process",
+              "name": "Сервис \nоплаты",
+              "description": "Сервис, в котором рекламодатели или стингеры платят или получают деньги за показ рекламы или за контент соответственно.",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": false,
+              "privilegeLevel": "",
+              "threats": []
+            }
+          },
+          {
+            "position": {
+              "x": 1340,
+              "y": 495
+            },
+            "size": {
+              "width": 120,
+              "height": 60
+            },
+            "attrs": {
+              "text": {
+                "text": "БД транзакций"
+              },
+              "topLine": {
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              },
+              "bottomLine": {
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "store",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "4983fb9d-03fa-4217-9a49-92576846f72a"
+                },
+                {
+                  "group": "right",
+                  "id": "c796c581-03f4-4f38-b251-544919171086"
+                },
+                {
+                  "group": "bottom",
+                  "id": "4085859b-1fbe-40ab-bd82-3c4264db8b14"
+                },
+                {
+                  "group": "left",
+                  "id": "f67dc74d-7be5-42e4-ac91-fcce014b664c"
+                }
+              ]
+            },
+            "id": "17bf37c0-f118-491f-83c4-d86c8baa0663",
+            "zIndex": 23,
+            "data": {
+              "type": "tm.Store",
+              "name": "БД транзакций",
+              "description": "БД для записания транзакций",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isALog": false,
+              "isEncrypted": false,
+              "isSigned": false,
+              "storesCredentials": false,
+              "storesInventory": false,
+              "threats": []
+            }
+          },
+          {
+            "position": {
+              "x": 120,
+              "y": 390
+            },
+            "size": {
+              "width": 112.5,
+              "height": 60
+            },
+            "attrs": {
+              "text": {
+                "text": "Покупатель \nрекламы"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "actor",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "03117a45-85cd-4f72-bddf-97f611e48dfd"
+                },
+                {
+                  "group": "right",
+                  "id": "1353878f-0a93-46ba-a685-c17a948c89b7"
+                },
+                {
+                  "group": "bottom",
+                  "id": "410345a1-28ad-43ce-9c4d-f808bdd9ecc3"
+                },
+                {
+                  "group": "left",
+                  "id": "5475d3fe-44cf-4588-9c79-a3daea2f9e77"
+                }
+              ]
+            },
+            "id": "14b94d9a-a7b6-4325-b9ca-8c206f5bbfa5",
+            "zIndex": 24,
+            "data": {
+              "type": "tm.Actor",
+              "name": "Покупатель \nрекламы",
+              "description": "Пользователь, который решил приобрести рекламу на сайте",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "providesAuthentication": false,
               "threats": []
             }
           }
