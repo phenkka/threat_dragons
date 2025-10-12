@@ -16,7 +16,816 @@
         "placeholder": "New STRIDE diagram description",
         "thumbnail": "./public/content/images/thumbnail.stride.jpg",
         "version": "2.5.0",
-        "cells": []
+        "cells": [
+          {
+            "position": {
+              "x": 70,
+              "y": 35
+            },
+            "size": {
+              "width": 350,
+              "height": 400
+            },
+            "attrs": {
+              "label": {
+                "text": "Интернет"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "id": "3b177ab8-249a-484f-951f-43107c69a448",
+            "zIndex": -1,
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "Интернет",
+              "description": "Первая зона доверия (внешняя)",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false
+            }
+          },
+          {
+            "position": {
+              "x": 120,
+              "y": 90
+            },
+            "size": {
+              "width": 112.5,
+              "height": 60
+            },
+            "attrs": {
+              "text": {
+                "text": "Читатель"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "actor",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "03117a45-85cd-4f72-bddf-97f611e48dfd"
+                },
+                {
+                  "group": "right",
+                  "id": "1353878f-0a93-46ba-a685-c17a948c89b7"
+                },
+                {
+                  "group": "bottom",
+                  "id": "410345a1-28ad-43ce-9c4d-f808bdd9ecc3"
+                },
+                {
+                  "group": "left",
+                  "id": "5475d3fe-44cf-4588-9c79-a3daea2f9e77"
+                }
+              ]
+            },
+            "id": "0da02a95-7c64-4eac-9f09-226e26d907ba",
+            "zIndex": 0,
+            "data": {
+              "type": "tm.Actor",
+              "name": "Читатель",
+              "description": "Пользователь, который просматривает новости и рекламу.",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "providesAuthentication": false,
+              "threats": []
+            }
+          },
+          {
+            "position": {
+              "x": 120,
+              "y": 162
+            },
+            "size": {
+              "width": 112.5,
+              "height": 60
+            },
+            "attrs": {
+              "text": {
+                "text": "Редактор"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "actor",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "03117a45-85cd-4f72-bddf-97f611e48dfd"
+                },
+                {
+                  "group": "right",
+                  "id": "1353878f-0a93-46ba-a685-c17a948c89b7"
+                },
+                {
+                  "group": "bottom",
+                  "id": "410345a1-28ad-43ce-9c4d-f808bdd9ecc3"
+                },
+                {
+                  "group": "left",
+                  "id": "5475d3fe-44cf-4588-9c79-a3daea2f9e77"
+                }
+              ]
+            },
+            "id": "5bec3de7-3586-423c-96c3-ee7d50819272",
+            "zIndex": 1,
+            "data": {
+              "type": "tm.Actor",
+              "name": "Редактор",
+              "description": "Пользователь, который редактирует новости и рекламные баннеры перед\nпубликацией. И соответственно публикует их.",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "providesAuthentication": false,
+              "threats": []
+            }
+          },
+          {
+            "position": {
+              "x": 120,
+              "y": 236
+            },
+            "size": {
+              "width": 112.5,
+              "height": 60
+            },
+            "attrs": {
+              "text": {
+                "text": "Штатный \nжурналист"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "actor",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "03117a45-85cd-4f72-bddf-97f611e48dfd"
+                },
+                {
+                  "group": "right",
+                  "id": "1353878f-0a93-46ba-a685-c17a948c89b7"
+                },
+                {
+                  "group": "bottom",
+                  "id": "410345a1-28ad-43ce-9c4d-f808bdd9ecc3"
+                },
+                {
+                  "group": "left",
+                  "id": "5475d3fe-44cf-4588-9c79-a3daea2f9e77"
+                }
+              ]
+            },
+            "id": "71bd540b-5df9-4725-8cfb-b5c63001ca7c",
+            "zIndex": 2,
+            "data": {
+              "type": "tm.Actor",
+              "name": "Штатный \nжурналист",
+              "description": "Пользователь, который готовит новости, пользуясь услугами стрингеров.",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "providesAuthentication": false,
+              "threats": []
+            }
+          },
+          {
+            "position": {
+              "x": 120,
+              "y": 308
+            },
+            "size": {
+              "width": 112.5,
+              "height": 60
+            },
+            "attrs": {
+              "text": {
+                "text": "Стингер"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "actor",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "03117a45-85cd-4f72-bddf-97f611e48dfd"
+                },
+                {
+                  "group": "right",
+                  "id": "1353878f-0a93-46ba-a685-c17a948c89b7"
+                },
+                {
+                  "group": "bottom",
+                  "id": "410345a1-28ad-43ce-9c4d-f808bdd9ecc3"
+                },
+                {
+                  "group": "left",
+                  "id": "5475d3fe-44cf-4588-9c79-a3daea2f9e77"
+                }
+              ]
+            },
+            "id": "862f0943-7375-479d-9c79-392f8fa2d8e5",
+            "zIndex": 3,
+            "data": {
+              "type": "tm.Actor",
+              "name": "Стингер",
+              "description": "Человек, который публикует на внутреннем закрытом портале материалы и\nполучает вознаграждение, если их материал (текст, фото, видео) публикуется.\n",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "providesAuthentication": false,
+              "threats": []
+            }
+          },
+          {
+            "position": {
+              "x": 330,
+              "y": 200
+            },
+            "size": {
+              "width": 70,
+              "height": 70
+            },
+            "attrs": {
+              "text": {
+                "text": "Веб-сайт"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "f6e34110-df9a-448f-9349-3aa956afff9f"
+                },
+                {
+                  "group": "right",
+                  "id": "365cdcf5-97d1-4b59-b401-bee430a64052"
+                },
+                {
+                  "group": "bottom",
+                  "id": "c2c185da-421e-40ef-befc-9f4a94c8a848"
+                },
+                {
+                  "group": "left",
+                  "id": "a05b7264-1253-425d-8951-378ac15ea4b2"
+                }
+              ]
+            },
+            "id": "1ef582f5-37e9-4adb-81aa-3e97b7548859",
+            "zIndex": 4,
+            "data": {
+              "type": "tm.Process",
+              "name": "Веб-сайт",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": false,
+              "privilegeLevel": "",
+              "threats": []
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Data Flow",
+              "description": "Просмотр новостей и рекламы",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Data Flow"
+            ],
+            "id": "8e5274eb-b486-410c-94d3-ae1e2bb315ab",
+            "source": {
+              "cell": "0da02a95-7c64-4eac-9f09-226e26d907ba",
+              "port": "1353878f-0a93-46ba-a685-c17a948c89b7"
+            },
+            "target": {
+              "cell": "1ef582f5-37e9-4adb-81aa-3e97b7548859",
+              "port": "f6e34110-df9a-448f-9349-3aa956afff9f"
+            },
+            "vertices": [
+              {
+                "x": 330,
+                "y": 140
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Запрос",
+              "description": "Запрос на аутентификацию в системе и затем переход на сервис с контентом, где журналист собирает из той информации, которую отправил стингер, новость и добавляет в базу",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Запрос"
+            ],
+            "id": "cb09ce1a-785a-4fe6-b54e-8aec726c3154",
+            "source": {
+              "cell": "71bd540b-5df9-4725-8cfb-b5c63001ca7c",
+              "port": "1353878f-0a93-46ba-a685-c17a948c89b7"
+            },
+            "target": {
+              "cell": "1ef582f5-37e9-4adb-81aa-3e97b7548859",
+              "port": "a05b7264-1253-425d-8951-378ac15ea4b2"
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Запрос",
+              "description": "Запрос на аутентификацию в системе и затем редактирование новостей, добавленных от штатных журналистов с пометкой, какой стингер нашел данную инфу, и опубликование их",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Запрос"
+            ],
+            "id": "2e7fb16b-f5bc-498e-87d0-3d699ac7bd0e",
+            "source": {
+              "cell": "5bec3de7-3586-423c-96c3-ee7d50819272",
+              "port": "1353878f-0a93-46ba-a685-c17a948c89b7"
+            },
+            "target": {
+              "cell": "1ef582f5-37e9-4adb-81aa-3e97b7548859",
+              "port": "a05b7264-1253-425d-8951-378ac15ea4b2"
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Запрос",
+              "description": "Запрос на переход во внутренний портал, где он сможет загрузить любую инфу и указать свои реквизиты для получения вознаграждения, если его инфу опубликуют",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Запрос"
+            ],
+            "id": "d9bde900-34c4-4a7d-9542-71f180e2b62e",
+            "source": {
+              "cell": "862f0943-7375-479d-9c79-392f8fa2d8e5",
+              "port": "1353878f-0a93-46ba-a685-c17a948c89b7"
+            },
+            "target": {
+              "cell": "1ef582f5-37e9-4adb-81aa-3e97b7548859",
+              "port": "c2c185da-421e-40ef-befc-9f4a94c8a848"
+            },
+            "vertices": [
+              {
+                "x": 330,
+                "y": 310
+              }
+            ]
+          }
+        ]
       }
     ],
     "diagramTop": 1,
