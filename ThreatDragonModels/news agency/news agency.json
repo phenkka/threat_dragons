@@ -824,6 +824,1073 @@
                 "y": 310
               }
             ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Запрос на\nаутентификацию",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Запрос на\nаутентификацию"
+            ],
+            "id": "f23ec41c-07fc-415f-a6c5-b8d9b87d0626",
+            "source": {
+              "cell": "78123676-7cd6-4bda-948c-34d706535c2a",
+              "port": "f6e34110-df9a-448f-9349-3aa956afff9f"
+            },
+            "target": {
+              "cell": "253a4683-70d8-40c6-a305-e39981607561",
+              "port": "a05b7264-1253-425d-8951-378ac15ea4b2"
+            },
+            "vertices": [
+              {
+                "x": 570,
+                "y": 150
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Ответ",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Ответ"
+            ],
+            "id": "930c449f-f164-4a78-bbae-58ea15d99433",
+            "source": {
+              "cell": "253a4683-70d8-40c6-a305-e39981607561",
+              "port": "c2c185da-421e-40ef-befc-9f4a94c8a848"
+            },
+            "target": {
+              "cell": "78123676-7cd6-4bda-948c-34d706535c2a",
+              "port": "365cdcf5-97d1-4b59-b401-bee430a64052"
+            },
+            "vertices": [
+              {
+                "x": 650,
+                "y": 210
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Data Flow",
+              "description": "Отправка стингера на внутренний портал",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Data Flow"
+            ],
+            "id": "379edb67-fc2f-4ef4-a191-8e6c9996abf9",
+            "source": {
+              "cell": "78123676-7cd6-4bda-948c-34d706535c2a",
+              "port": "c2c185da-421e-40ef-befc-9f4a94c8a848"
+            },
+            "target": {
+              "cell": "66f15a5b-9b46-4a6c-8f40-90628e6e8ae7",
+              "port": "f6e34110-df9a-448f-9349-3aa956afff9f"
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Data Flow",
+              "description": "Переход на единственную точку входа в Веб-приложение",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Data Flow"
+            ],
+            "id": "f54898fd-ffba-44a5-b51e-66a4f2f9fbb9",
+            "source": {
+              "cell": "1ef582f5-37e9-4adb-81aa-3e97b7548859",
+              "port": "365cdcf5-97d1-4b59-b401-bee430a64052"
+            },
+            "target": {
+              "cell": "78123676-7cd6-4bda-948c-34d706535c2a",
+              "port": "a05b7264-1253-425d-8951-378ac15ea4b2"
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Data Flow",
+              "description": "Отправка уже аутентифицированных редакторов на сервис публикации новостей",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Data Flow"
+            ],
+            "id": "ed525cf1-ea0c-4b23-bf40-2d3c27670268",
+            "source": {
+              "cell": "78123676-7cd6-4bda-948c-34d706535c2a",
+              "port": "365cdcf5-97d1-4b59-b401-bee430a64052"
+            },
+            "target": {
+              "cell": "5f362e1a-de43-4c9e-8685-6e867dd89689",
+              "port": "a05b7264-1253-425d-8951-378ac15ea4b2"
+            },
+            "vertices": [
+              {
+                "x": 680,
+                "y": 235
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Data Flow",
+              "description": "Отправка уже аутентифицированных редакторов на сервис публикации рекламы",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Data Flow"
+            ],
+            "id": "1d6ab6a3-fff3-4e2d-ac35-f36fb099c030",
+            "source": {
+              "cell": "78123676-7cd6-4bda-948c-34d706535c2a",
+              "port": "365cdcf5-97d1-4b59-b401-bee430a64052"
+            },
+            "target": {
+              "cell": "ba7a038d-cc62-45ce-8229-5ad538a0b69f",
+              "port": "a05b7264-1253-425d-8951-378ac15ea4b2"
+            },
+            "vertices": [
+              {
+                "x": 670,
+                "y": 280
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Data Flow",
+              "description": "Отправка уже аутентифицированных журналистов в сервис для создания новостей",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": []
+            },
+            "labels": [
+              "Data Flow"
+            ],
+            "id": "539cdeb6-75e8-47e0-9683-4d6450eeafd8",
+            "source": {
+              "cell": "78123676-7cd6-4bda-948c-34d706535c2a",
+              "port": "365cdcf5-97d1-4b59-b401-bee430a64052"
+            },
+            "target": {
+              "cell": "3f0e55db-5c11-4c84-9a85-081c09fb14cd",
+              "port": "f6e34110-df9a-448f-9349-3aa956afff9f"
+            },
+            "vertices": [
+              {
+                "x": 640,
+                "y": 310
+              }
+            ]
+          },
+          {
+            "position": {
+              "x": 513,
+              "y": 200
+            },
+            "size": {
+              "width": 70,
+              "height": 70
+            },
+            "attrs": {
+              "text": {
+                "text": "API-шлюз"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "f6e34110-df9a-448f-9349-3aa956afff9f"
+                },
+                {
+                  "group": "right",
+                  "id": "365cdcf5-97d1-4b59-b401-bee430a64052"
+                },
+                {
+                  "group": "bottom",
+                  "id": "c2c185da-421e-40ef-befc-9f4a94c8a848"
+                },
+                {
+                  "group": "left",
+                  "id": "a05b7264-1253-425d-8951-378ac15ea4b2"
+                }
+              ]
+            },
+            "id": "78123676-7cd6-4bda-948c-34d706535c2a",
+            "zIndex": 11,
+            "data": {
+              "type": "tm.Process",
+              "name": "API-шлюз",
+              "description": "Сервис для маршрутизация запросов, валидация данных.\nРедакторов и журналистов отправляет в сервис аутентификации для начала, а затем в свои сервисы\nСтингера отправляет на внутренний портал для загрузки контента",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": false,
+              "privilegeLevel": "",
+              "threats": []
+            }
+          },
+          {
+            "position": {
+              "x": 613,
+              "y": 60
+            },
+            "size": {
+              "width": 130,
+              "height": 120
+            },
+            "attrs": {
+              "text": {
+                "text": "Сервис\nаутентификации"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "f6e34110-df9a-448f-9349-3aa956afff9f"
+                },
+                {
+                  "group": "right",
+                  "id": "365cdcf5-97d1-4b59-b401-bee430a64052"
+                },
+                {
+                  "group": "bottom",
+                  "id": "c2c185da-421e-40ef-befc-9f4a94c8a848"
+                },
+                {
+                  "group": "left",
+                  "id": "a05b7264-1253-425d-8951-378ac15ea4b2"
+                }
+              ]
+            },
+            "id": "253a4683-70d8-40c6-a305-e39981607561",
+            "zIndex": 12,
+            "data": {
+              "type": "tm.Process",
+              "name": "Сервис\nаутентификации",
+              "description": "Сервис для аутентификации редакторов и штатных журналистов",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": false,
+              "privilegeLevel": "",
+              "threats": []
+            }
+          },
+          {
+            "position": {
+              "x": 520,
+              "y": 340
+            },
+            "size": {
+              "width": 110,
+              "height": 110
+            },
+            "attrs": {
+              "text": {
+                "text": "Внутренний \nконтент портал"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "f6e34110-df9a-448f-9349-3aa956afff9f"
+                },
+                {
+                  "group": "right",
+                  "id": "365cdcf5-97d1-4b59-b401-bee430a64052"
+                },
+                {
+                  "group": "bottom",
+                  "id": "c2c185da-421e-40ef-befc-9f4a94c8a848"
+                },
+                {
+                  "group": "left",
+                  "id": "a05b7264-1253-425d-8951-378ac15ea4b2"
+                }
+              ]
+            },
+            "id": "66f15a5b-9b46-4a6c-8f40-90628e6e8ae7",
+            "zIndex": 13,
+            "data": {
+              "type": "tm.Process",
+              "name": "Внутренний \nконтент портал",
+              "description": "Внутренний закрытый портал для стингеров, где они могут загружать свой контент для будущей публикации",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": false,
+              "privilegeLevel": "",
+              "threats": []
+            }
+          },
+          {
+            "position": {
+              "x": 723,
+              "y": 180
+            },
+            "size": {
+              "width": 100,
+              "height": 90
+            },
+            "attrs": {
+              "text": {
+                "text": "Сервис\nпубликации\nновостей"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "f6e34110-df9a-448f-9349-3aa956afff9f"
+                },
+                {
+                  "group": "right",
+                  "id": "365cdcf5-97d1-4b59-b401-bee430a64052"
+                },
+                {
+                  "group": "bottom",
+                  "id": "c2c185da-421e-40ef-befc-9f4a94c8a848"
+                },
+                {
+                  "group": "left",
+                  "id": "a05b7264-1253-425d-8951-378ac15ea4b2"
+                }
+              ]
+            },
+            "id": "5f362e1a-de43-4c9e-8685-6e867dd89689",
+            "zIndex": 14,
+            "data": {
+              "type": "tm.Process",
+              "name": "Сервис\nпубликации\nновостей",
+              "description": "Сервис предназначенный для редактора, где он собирает новости журналистов, редактирует их и затем опубликовывает.",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": false,
+              "privilegeLevel": "",
+              "threats": []
+            }
+          },
+          {
+            "position": {
+              "x": 763,
+              "y": 278
+            },
+            "size": {
+              "width": 100,
+              "height": 90
+            },
+            "attrs": {
+              "text": {
+                "text": "Сервис \nпубликации \nрекламы"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "f6e34110-df9a-448f-9349-3aa956afff9f"
+                },
+                {
+                  "group": "right",
+                  "id": "365cdcf5-97d1-4b59-b401-bee430a64052"
+                },
+                {
+                  "group": "bottom",
+                  "id": "c2c185da-421e-40ef-befc-9f4a94c8a848"
+                },
+                {
+                  "group": "left",
+                  "id": "a05b7264-1253-425d-8951-378ac15ea4b2"
+                }
+              ]
+            },
+            "id": "ba7a038d-cc62-45ce-8229-5ad538a0b69f",
+            "zIndex": 15,
+            "data": {
+              "type": "tm.Process",
+              "name": "Сервис \nпубликации \nрекламы",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": false,
+              "privilegeLevel": "",
+              "threats": []
+            }
+          },
+          {
+            "position": {
+              "x": 673,
+              "y": 345
+            },
+            "size": {
+              "width": 100,
+              "height": 90
+            },
+            "attrs": {
+              "text": {
+                "text": "Сервис для\nсоздания\nновостей"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "f6e34110-df9a-448f-9349-3aa956afff9f"
+                },
+                {
+                  "group": "right",
+                  "id": "365cdcf5-97d1-4b59-b401-bee430a64052"
+                },
+                {
+                  "group": "bottom",
+                  "id": "c2c185da-421e-40ef-befc-9f4a94c8a848"
+                },
+                {
+                  "group": "left",
+                  "id": "a05b7264-1253-425d-8951-378ac15ea4b2"
+                }
+              ]
+            },
+            "id": "3f0e55db-5c11-4c84-9a85-081c09fb14cd",
+            "zIndex": 16,
+            "data": {
+              "type": "tm.Process",
+              "name": "Сервис для\nсоздания\nновостей",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": false,
+              "privilegeLevel": "",
+              "threats": []
+            }
           }
         ]
       }
