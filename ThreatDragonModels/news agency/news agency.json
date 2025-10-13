@@ -41,13 +41,6 @@
               "description": "Первая зона доверия (внешняя)",
               "isTrustBoundary": true,
               "hasOpenThreats": false
-            },
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove"
-              ],
-              "name": null
             }
           },
           {
@@ -700,13 +693,26 @@
                   "new": false,
                   "number": 12,
                   "score": ""
+                },
+                {
+                  "id": "bc2740f3-be4c-40dd-b3c2-a6f2ea55847a",
+                  "title": "23. Back button",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Information disclosure",
+                  "description": "Утечка данных через кэш",
+                  "mitigation": "no-cache headers, CSP ",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 24,
+                  "score": ""
                 }
               ],
               "threatFrequency": {
-                "spoofing": 1,
+                "spoofing": 2,
                 "tampering": 0,
                 "repudiation": 0,
-                "informationDisclosure": 0,
+                "informationDisclosure": 1,
                 "denialOfService": 0,
                 "elevationOfPrivilege": 0
               }
@@ -2875,62 +2881,8 @@
             "shape": "flow",
             "attrs": {
               "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "Data Flow",
-              "description": "Отправка стингера и покупателя рекламы на сервис оплаты.",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": []
-            },
-            "labels": [
-              "Data Flow"
-            ],
-            "id": "ab7c5dae-21a7-4003-9187-528deebadcc5",
-            "source": {
-              "cell": "78123676-7cd6-4bda-948c-34d706535c2a",
-              "port": "c2c185da-421e-40ef-befc-9f4a94c8a848"
-            },
-            "target": {
-              "cell": "22a5929a-9fe7-4584-a9ca-1b9a4dc85e0d",
-              "port": "a05b7264-1253-425d-8951-378ac15ea4b2"
-            },
-            "vertices": [
-              {
-                "x": 500,
-                "y": 160
-              },
-              {
-                "x": 570,
-                "y": 290
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "targetMarker": {
                   "name": "block"
                 },
@@ -2951,12 +2903,31 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "isBidirectional": false,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
-              "threats": []
+              "threats": [
+                {
+                  "id": "10531b30-42ff-4133-9ea0-252db9aeb41a",
+                  "title": "21. перехват HTTP",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Information disclosure",
+                  "description": "Утечка платёжных данных",
+                  "mitigation": "TLS 1.3/1.2, HTTPS,  PCI DSS compliance",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 22,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "tampering": 0,
+                "informationDisclosure": 1,
+                "denialOfService": 0
+              }
             },
             "labels": [
               "Data Flow"
@@ -2978,6 +2949,81 @@
               {
                 "x": 490,
                 "y": 160
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Data Flow",
+              "description": "Отправка стингера и покупателя рекламы на сервис оплаты.",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [
+                {
+                  "id": "0cbf5b78-967c-41a7-a3a1-0dc81a383627",
+                  "title": "22. перехват HTTP",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Information disclosure",
+                  "description": "Утечка платёжных данных",
+                  "mitigation": "TLS 1.3/1.2, HTTPS,  PCI DSS compliance",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 23,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "tampering": 2,
+                "informationDisclosure": 1,
+                "denialOfService": 0
+              }
+            },
+            "labels": [
+              "Data Flow"
+            ],
+            "id": "ab7c5dae-21a7-4003-9187-528deebadcc5",
+            "source": {
+              "cell": "78123676-7cd6-4bda-948c-34d706535c2a",
+              "port": "c2c185da-421e-40ef-befc-9f4a94c8a848"
+            },
+            "target": {
+              "cell": "22a5929a-9fe7-4584-a9ca-1b9a4dc85e0d",
+              "port": "a05b7264-1253-425d-8951-378ac15ea4b2"
+            },
+            "vertices": [
+              {
+                "x": 500,
+                "y": 160
+              },
+              {
+                "x": 570,
+                "y": 290
               }
             ]
           },
@@ -3124,6 +3170,19 @@
                   "new": false,
                   "number": 7,
                   "score": ""
+                },
+                {
+                  "id": "a3eb1258-7425-42f2-88bb-130f217ca790",
+                  "title": "32. Flood login",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Denial of service",
+                  "description": "Брутфорс-атака на учётные записи",
+                  "mitigation": "Rate-limiting по IP/логину,  капча после N попыток, блокировка учётных записей на время, анализ аномалий входа",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 33,
+                  "score": ""
                 }
               ],
               "threatFrequency": {
@@ -3131,9 +3190,16 @@
                 "tampering": 0,
                 "repudiation": 0,
                 "informationDisclosure": 0,
-                "denialOfService": 2,
+                "denialOfService": 3,
                 "elevationOfPrivilege": 0
               }
+            },
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove"
+              ],
+              "name": null
             }
           },
           {
@@ -3305,10 +3371,36 @@
                   "new": false,
                   "number": 13,
                   "score": ""
+                },
+                {
+                  "id": "f0dc7916-147e-496e-8c43-7bd57acb3384",
+                  "title": "24. CSRF",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Spoofing",
+                  "description": "Подмена прав через UI",
+                  "mitigation": "CSRF token, повторная аутентификация",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 25,
+                  "score": ""
+                },
+                {
+                  "id": "12365253-e7a7-44f0-9c67-da49ad38f3de",
+                  "title": "30. Слабые пароли",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Spoofing",
+                  "description": "Подмена личности из-за слабых паролей",
+                  "mitigation": "Политика сложных паролей, блокировка распространённых вариантов",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 31,
+                  "score": ""
                 }
               ],
               "threatFrequency": {
-                "spoofing": 2,
+                "spoofing": 4,
                 "tampering": 0,
                 "repudiation": 1,
                 "informationDisclosure": 1,
@@ -3447,14 +3539,40 @@
                   "new": false,
                   "number": 15,
                   "score": ""
+                },
+                {
+                  "id": "7d8817d2-9a2b-4b3d-8d3b-497883e23a57",
+                  "title": "25. RCE",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Tampering",
+                  "description": "Загрузка исполнительных файлов",
+                  "mitigation": "MIME, переименовывать",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 26,
+                  "score": ""
+                },
+                {
+                  "id": "c8e051ec-8ce9-45d8-8e57-65c8b8eeb453",
+                  "title": "27. Upload bomb",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Denial of service",
+                  "description": "Загрузка больших файлов ",
+                  "mitigation": "Лимит в N МБ для каждого пользователя (стингера)",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 28,
+                  "score": ""
                 }
               ],
               "threatFrequency": {
                 "spoofing": 0,
-                "tampering": 1,
+                "tampering": 2,
                 "repudiation": 0,
                 "informationDisclosure": 0,
-                "denialOfService": 0,
+                "denialOfService": 1,
                 "elevationOfPrivilege": 0
               }
             }
@@ -3589,6 +3707,19 @@
                   "new": false,
                   "number": 8,
                   "score": ""
+                },
+                {
+                  "id": "26046f87-9d5f-4ae8-891e-3f69ac087941",
+                  "title": "26. Workflow bypass",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Elevation of privilege",
+                  "description": "Публикация без ревью",
+                  "mitigation": "2FA утверждение (сначала просто редактор, а затем мейн редактор)",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 27,
+                  "score": ""
                 }
               ],
               "threatFrequency": {
@@ -3597,7 +3728,7 @@
                 "repudiation": 0,
                 "informationDisclosure": 0,
                 "denialOfService": 0,
-                "elevationOfPrivilege": 0
+                "elevationOfPrivilege": 1
               }
             }
           },
@@ -3757,8 +3888,8 @@
                 "text": "Сервис для\nсоздания\nновостей"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -3855,12 +3986,34 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "handlesCardPayment": false,
               "handlesGoodsOrServices": false,
               "isWebApplication": false,
               "privilegeLevel": "",
-              "threats": []
+              "threats": [
+                {
+                  "id": "45756225-0bdb-4b1f-887a-21cc1e07f968",
+                  "title": "31. Я этого не делал",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Repudiation",
+                  "description": "Отрицание в создании новости",
+                  "mitigation": "Электронная подпись контента, audit record",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 32,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 0,
+                "tampering": 0,
+                "repudiation": 1,
+                "informationDisclosure": 0,
+                "denialOfService": 0,
+                "elevationOfPrivilege": 0
+              }
             }
           },
           {
@@ -4023,11 +4176,13 @@
                 "text": "Файловое хранилище\nдля контента"
               },
               "topLine": {
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               },
               "bottomLine": {
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -4124,13 +4279,33 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "isALog": false,
               "isEncrypted": false,
               "isSigned": false,
               "storesCredentials": false,
               "storesInventory": false,
-              "threats": []
+              "threats": [
+                {
+                  "id": "6ee38cf5-1bc4-435a-8025-7247d612a261",
+                  "title": "29. Guessable URL",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Information disclosure",
+                  "description": "Неавторизованный доступ к конфиденциальным файлам (документы, изображения)",
+                  "mitigation": "Временные signed URLs, ACL per user",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 30,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "tampering": 0,
+                "repudiation": 0,
+                "informationDisclosure": 1,
+                "denialOfService": 0
+              }
             }
           },
           {
@@ -4271,11 +4446,13 @@
                 "text": "БД новостей"
               },
               "topLine": {
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               },
               "bottomLine": {
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -4372,13 +4549,33 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "isALog": false,
               "isEncrypted": false,
               "isSigned": false,
               "storesCredentials": false,
               "storesInventory": false,
-              "threats": []
+              "threats": [
+                {
+                  "id": "64197313-97b0-4cdb-b818-f19c4f465312",
+                  "title": "28. Изменение записи",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Tampering",
+                  "description": "Изменение записей (например статус изменить для новостей, чтоб выплат больше было, или изменить - кто новость нашел)",
+                  "mitigation": "Проверка прав БД, триггеры на крит изменения, мин привелегии",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 29,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "tampering": 1,
+                "repudiation": 0,
+                "informationDisclosure": 0,
+                "denialOfService": 0
+              }
             }
           },
           {
@@ -4987,6 +5184,6 @@
     ],
     "diagramTop": 1,
     "reviewer": "",
-    "threatTop": 21
+    "threatTop": 33
   }
 }
